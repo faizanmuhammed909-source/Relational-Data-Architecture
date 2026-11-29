@@ -1,4 +1,4 @@
-\# PostgreSQL Data Warehouse Project
+# PostgreSQL Data Warehouse Project
 
 
 
@@ -6,15 +6,15 @@ This project showcases a complete data warehousing and analytics solution, inclu
 
 
 
-\*\*Credits:\*\* Project inspired by and based on content from \*\[Data with Baraa](https://youtu.be/9GVqKuTVANE)\*.
+**Credits:** Project inspired by and based on content from *[Data with Baraa](https://youtu.be/9GVqKuTVANE)*.
 
 
 
-\---
+---
 
 
 
-\## 📖 Project Overview
+## 📖 Project Overview
 
 
 
@@ -22,39 +22,39 @@ This project includes:
 
 
 
-1\. \*\*Data Architecture\*\*: Building a data warehouse using the Medallion Architecture with \*\*Bronze\*\*, \*\*Silver\*\*, and \*\*Gold\*\* layers.
+1. **Data Architecture**: Building a data warehouse using the Medallion Architecture with **Bronze**, **Silver**, and **Gold** layers.
 
-2\. \*\*ETL Pipelines\*\*: Extracting, transforming, and loading data from multiple source systems into the warehouse.
+2. **ETL Pipelines**: Extracting, transforming, and loading data from multiple source systems into the warehouse.
 
-3\. \*\*Data Modeling\*\*: Designing fact and dimension tables for efficient analytical queries.
+3. **Data Modeling**: Designing fact and dimension tables for efficient analytical queries.
 
-4\. \*\*Data Analysis\*\*: Using SQL queries to generate insights.
-
-
-
-\---
+4. **Data Analysis**: Using SQL queries to generate insights.
 
 
 
-\## 🛠️ Tools Used
+---
 
 
 
-\- \*\*\[Datasets](datasets/)\*\*: Access the project datasets (CSV files).
-
-\- \*\*\[PostgreSQL](https://www.postgresql.org/download/)\*\*: Open-source relational database for hosting your data warehouse.
-
-\- \*\*\[VS Code](https://code.visualstudio.com/download)\*\*: A go-to GUI for PostgreSQL database management and executing SQL queries.
-
-\- \*\*\[Notion Project Steps](https://shorturl.at/yMIZt)\*\*: Access all project phases and tasks.
+## 🛠️ Tools Used
 
 
 
-\---
+- **[Datasets](datasets/)**: Access the project datasets (CSV files).
+
+- **[PostgreSQL](https://www.postgresql.org/download/)**: Open-source relational database for hosting your data warehouse.
+
+- **[VS Code](https://code.visualstudio.com/download)**: A go-to GUI for PostgreSQL database management and executing SQL queries.
+
+- **[Notion Project Steps](https://shorturl.at/yMIZt)**: Access all project phases and tasks.
 
 
 
-\## 📂 Repository Structure
+---
+
+
+
+## 📂 Repository Structure
 
 ```
 
@@ -62,23 +62,23 @@ PostgreSQL-Data-Warehouse-Project/
 
 │
 
-├── datasets/ # Raw datasets used for the project (ERP and CRM data)
+├── datasets # Raw datasets used for the project (ERP and CRM data)
 
 │
 
-├── docs/ # Project documentation and architecture details
+├── docs # Project documentation and architecture details
 
-│ ├── ETL\_process.png # A diagram created in Draw.io showing ETL techniques and methods used in this project
+│ ├── ETL_process.png # A diagram created in Draw.io showing ETL techniques and methods used in this project
 
-│ ├── data\_architecture.png # A diagram created in Draw.io showing the project's architecture
+│ ├── data_architecture.png # A diagram created in Draw.io showing the project's architecture
 
-│ ├── data\_catalogue.md # Catalog of datasets, including field descriptions and metadata
+│ ├── data_catalogue.md # Catalog of datasets, including field descriptions and metadata
 
-│ ├── data\_flow.png # A diagram created in Draw.io for the data flow diagram
+│ ├── data_flow.png # A diagram created in Draw.io for the data flow diagram
 
-│ ├── data\_integration\_model.png # A diagram created in Draw.io that shows how tables are related to each other.
+│ ├── data_integration_model.png # A diagram created in Draw.io that shows how tables are related to each other.
 
-│ ├── gold\_layer\_data\_model.png # A diagram created in Draw.io that shows gold layer data model (star schema)
+│ ├── gold_layer_data_model.png # A diagram created in Draw.io that shows gold layer data model (star schema)
 
 │ ├── naming-conventions.md # Consistent naming guidelines for tables, columns, and files
 
@@ -106,55 +106,55 @@ PostgreSQL-Data-Warehouse-Project/
 
 ```
 
-\---
+---
 
 
 
-\## 🚀 Project Requirements
+## 🚀 Project Requirements
 
 
 
-\### Building the Data Warehouse
+### Building the Data Warehouse
 
 
 
-\#### Objective
+#### Objective
 
 Build a PostgreSQL data warehouse that combines sales data for reporting and analysis.
 
 
 
-\#### Tasks
+#### Tasks
 
-\- Load data from two CSV sources (ERP and CRM).
+- Load data from two CSV sources (ERP and CRM).
 
-\- Clean and handle data quality issues before analysis.
+- Clean and handle data quality issues before analysis.
 
-\- Integrate both sources into a single, analytics-friendly data model.
+- Integrate both sources into a single, analytics-friendly data model.
 
-\- Use only the latest dataset (no historical tracking required).
+- Use only the latest dataset (no historical tracking required).
 
-\- Document the data model for business users and analytics teams.
-
-
-
-\---
+- Document the data model for business users and analytics teams.
 
 
 
-\### BI: Analytics \& Reporting (Data Analysis)
+---
 
 
 
-\#### Objective
+### BI: Analytics \& Reporting (Data Analysis)
+
+
+
+#### Objective
 
 Develop SQL-based analytics to deliver granular insights into:
 
-\- \*\*Customer Behavior\*\*
+- **Customer Behavior**
 
-\- \*\*Product Performance\*\*
+- **Product Performance**
 
-\- \*\*Sales Trends\*\*
+- **Sales Trends**
 
 
 
@@ -162,31 +162,31 @@ These insights empower stakeholders with critical business metrics, enabling str
 
 
 
-\---
+---
 
 
 
-\## 🏗️ Data Architecture
+## 🏗️ Data Architecture
 
 
 
-The data architecture for this project adheres to the Medallion Architecture, comprising \*\*Bronze\*\*, \*\*Silver\*\*, and \*\*Gold\*\* layers:
+The data architecture for this project adheres to the Medallion Architecture, comprising **Bronze**, **Silver**, and **Gold** layers:
 
-1\. \*\*Bronze Layer\*\*: Stores raw data in its original form from the source systems. Data is ingested from CSV files into the PostgreSQL database.
+1. **Bronze Layer**: Stores raw data in its original form from the source systems. Data is ingested from CSV files into the PostgreSQL database.
 
-2\. \*\*Silver Layer\*\*: Involves data cleansing, standardization, and normalization processes to prepare data for analysis.
+2. **Silver Layer**: Involves data cleansing, standardization, and normalization processes to prepare data for analysis.
 
-3\. \*\*Gold Layer\*\*: Hosts business-ready data modeled into a star schema for reporting and analytics.
-
-
-
-!\[Data Architecture](docs/data\_architecture.png)
+3. **Gold Layer**: Hosts business-ready data modeled into a star schema for reporting and analytics.
 
 
 
-\---
+![Data Architecture](docs/data_architecture.png)
 
 
 
-\---
+---
+
+
+
+---
 
